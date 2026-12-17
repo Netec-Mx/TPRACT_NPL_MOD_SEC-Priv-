@@ -29,8 +29,8 @@ Esto ya lo dejó listo el facilitador. Los pasos de preparación están en [Prer
 | Equipo                  | Windows Server con escritorio                                                                                                                                  |
 | Editor                  | Visual Studio Code, con las extensiones Python y Jupyter                                                                                                       |
 | Carpeta                 | `C:\Users\<tu_usuario>\nlp_banking_lab`                                                                                                                        |
-| Kernel del notebook     | **Python (nlp_banking_lab)**                                                                                                                                   |
-| Python                  | 3.10, 64 bits, dentro de la carpeta `nlp_env`                                                                                                                  |
+| Kernel del notebook     | Entorno `nlp_env` (Python 3.11.9), también registrado como **Python (nlp_banking_lab)**                                                                        |
+| Python                  | 3.11.9, 64 bits, dentro de la carpeta `nlp_env`                                                                                                                |
 | Librerías ya instaladas | TensorFlow 2.15.0, Gast 0.5.4, NumPy 1.26.4, pandas 2.2.1, scikit-learn 1.4.1.post1, NLTK 3.8.1, Gensim 4.3.2, SciPy 1.12.0, Matplotlib 3.8.3, Unidecode 1.3.8 |
 | Internet                | Solo la primera vez, para bajar la lista de palabras vacías del español                                                                                        |
 
@@ -42,8 +42,8 @@ Conocimientos que ayudan: leer una tabla y cambiar un texto entre comillas. No h
 1. Abre Visual Studio Code.
 2. **Archivo > Abrir carpeta** y elige `C:\Users\<tu_usuario>\nlp_banking_lab`.
 3. Confía en la carpeta si Visual Studio Code lo pregunta.
-4. Entra a `notebooks`. Crea un notebook llamado `siamese_banking_duplicates.ipynb` (**Archivo > Nuevo archivo**, elige notebook).
-5. Arriba a la derecha elige el kernel **Python (nlp_banking_lab)**.
+4. Crea el notebook: selecciona **Archivo > Nuevo archivo** y elige **Jupyter Notebook**. Guárdalo con **Archivo > Guardar como**, dentro de la carpeta `notebooks`, con el nombre `siamese_banking_duplicates.ipynb`.
+5. Arriba a la derecha haz clic en **Seleccionar kernel**, selecciona **Entornos de Python** y después `nlp_env`. Debe aparecer con la versión `3.11.9`. Si no está ahí, elige **Kernel de Jupyter existente** y luego **Python (nlp_banking_lab)**.
 6. Copia cada bloque gris de esta guía en una celda nueva, en el orden en que aparece, y ejecútalo.
 
 Si el kernel no aparece, avisa al facilitador. No cambies de intérprete.
@@ -777,7 +777,7 @@ Los cuatro archivos en `OK` y el acierto de la red por encima de 0.60.
 
 | Qué ves                                      | Qué hacer                                                                         |
 | -------------------------------------------- | --------------------------------------------------------------------------------- |
-| El kernel no es **Python (nlp_banking_lab)** | No sigas. Avisa al facilitador                                                    |
+| El kernel no es `nlp_env` (Python 3.11.9) ni **Python (nlp_banking_lab)** | No sigas. Avisa al facilitador                                                    |
 | `NameError`                                  | Esa celda usa un resultado anterior. Ejecuta desde la celda de arranque, en orden |
 | Falla la descarga de palabras vacías         | Revisa el internet de la máquina o pide al facilitador la carpeta `nltk_data`     |
 | Una celda de gráficos no dibuja              | Vuelve a ejecutarla. El archivo `.png` igual se guarda en `notebooks`             |
